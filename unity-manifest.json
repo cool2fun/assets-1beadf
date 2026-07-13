@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "game": "catch-the-bear",
+  "generatedAt": "2026-07-13T15:36:34.980Z",
+  "chunkSize": 19922944,
+  "assets": {
+    "Build/a452b5925705485d6745191f43787983.wasm": {
+      "kind": "wasm",
+      "mime": "application/wasm",
+      "size": 40249865,
+      "sha256": "02e0c7d7830b5dd7bcef9a5607f507127ed4e0561184d54b6db00776308550bf",
+      "sourceCompression": "raw",
+      "chunks": [
+        {
+          "path": "_unity_chunks/wasm-02e0c7d7830b5dd7/part-000.bin",
+          "size": 19922944,
+          "sha256": "eac839da75712e19c9660adf420bb4e1c9d62eca3912fd47d5b0860de30dd62e"
+        },
+        {
+          "path": "_unity_chunks/wasm-02e0c7d7830b5dd7/part-001.bin",
+          "size": 19922944,
+          "sha256": "7a2303977301ed7191d9db26f81d64d8a67705ff437e5121db14c28cf93176ee"
+        },
+        {
+          "path": "_unity_chunks/wasm-02e0c7d7830b5dd7/part-002.bin",
+          "size": 403977,
+          "sha256": "b34ea4fc7a249035f6a2828a0f8a1de59aa9454c620e582bba462c7425878591"
+        }
+      ]
+    }
+  }
+}

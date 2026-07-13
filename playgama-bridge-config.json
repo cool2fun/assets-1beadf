@@ -1,0 +1,53 @@
+{
+    "advertisement": {
+        "interstitial": {
+            "preloadOnStart": true
+        },
+        "rewarded": {
+            "preloadOnStart": true
+        },
+        "useBuiltInErrorPopup": true,
+        "backfillId": ""
+    },
+    "payments": [
+        {
+            "id": "coins_pack_1K",
+            "playgama": {
+                "amount": 19
+            }
+        },
+        {
+            "id": "coins_pack_5K",
+            "playgama": {
+                "amount": 89
+            }
+        },
+        {
+            "id": "coins_pack_10K",
+            "playgama": {
+                "amount": 179
+            }
+        },
+        {
+            "id": "coins_pack_25K",
+            "playgama": {
+                "amount": 349
+            }
+        },
+        {
+            "id": "coins_pack_50K",
+            "playgama": {
+                "amount": 599
+            }
+        },
+        {
+            "id": "coins_pack_100K",
+            "playgama": {
+                "amount": 999
+            }
+        }
+    ],
+    "leaderboards": [],
+    "sendAnalyticsEvents": false,
+    "showFullLoadingLogo": false
+}
